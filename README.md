@@ -1,24 +1,22 @@
 # Adaptive Multi-scale Perception-based Decoupled Network for Efficient and Accurate Photovoltaic Forecasting
 
-**Authors:**
-
-Lei Liu , Lelin Hu , Zhongwei Guo , Bin Li , and Hongwei Zhao
+>**Authors:** Lei Liu , Lelin Hu , Zhongwei Guo , Bin Li , and Hongwei Zhao
 
 This repo contains the code and data from our paper published in Journal of Solar Energy.
 
-## 1.Abstract
+Website：https://www.sciencedirect.com/science/article/abs/pii/S0038092X26002513.
 
-Abstract—Photovoltaic (PV) power is significantly affected by meteorological factors such as irradiance and temperature,and exhibits strong volatility under variable weather conditions,which brings great challenges to PV power forecasting. Existing forecasting methods mainly suffer from two limitations: 1) Multi factor coupled modeling approach is adopted without considering the heterogeneity in the intrinsic characteristics of different meteorological variables. 2) Multi-scale feature perception is introduced with fixed strategies, making it difficult to adaptively capture power fluctuations and periodic dynamic features driven by weather changes. To address these problems, this paper proposes an Adaptive Multi-scale Perception-based Decoupled Network (AMPDNet) for PV power forecasting. Unlike previous RNN-based models and Transformer-based models, AMPDNet is a lightweight and efficient forecasting model entirely based on convolutional operations. It introduces a decoupling paradigm that achieves triple decoupling of input information along temporal, channel, and variable dimensions, thereby enabling more fine-grained and effective feature extraction. The proposed Adaptive Multi-scale Convolution (AMSConv) module captures multi-scale temporal dependencies, aiming to handle forecasting tasks under variable weather conditions. Experimental results on two solar power stations operated by the State Grid Corporation of China show that AMPDNet reduces NMSE, NRMSE, and NMAE by 12.6%, 7.8%, and 9.2%, respectively, on average across the 15-minute, 1-hour, and 4-hour forecasting tasks. In terms of forecasting accuracy and efficiency, AMPDNet significantly outperforms mainstream methods such as PatchTST and Transformer, validating the effectiveness of its architectural design.
+## 1. Abstract
 
-## 2.Environment setup
+Photovoltaic (PV) power is significantly affected by meteorological factors such as irradiance and temperature,and exhibits strong volatility under variable weather conditions,which brings great challenges to PV power forecasting. Existing forecasting methods mainly suffer from two limitations: 1) Multi factor coupled modeling approach is adopted without considering the heterogeneity in the intrinsic characteristics of different meteorological variables. 2) Multi-scale feature perception is introduced with fixed strategies, making it difficult to adaptively capture power fluctuations and periodic dynamic features driven by weather changes. To address these problems, this paper proposes an Adaptive Multi-scale Perception-based Decoupled Network (AMPDNet) for PV power forecasting. Unlike previous RNN-based models and Transformer-based models, AMPDNet is a lightweight and efficient forecasting model entirely based on convolutional operations. It introduces a decoupling paradigm that achieves triple decoupling of input information along temporal, channel, and variable dimensions, thereby enabling more fine-grained and effective feature extraction. The proposed Adaptive Multi-scale Convolution (AMSConv) module captures multi-scale temporal dependencies, aiming to handle forecasting tasks under variable weather conditions. Experimental results on two solar power stations operated by the State Grid Corporation of China show that AMPDNet reduces NMSE, NRMSE, and NMAE by 12.6%, 7.8%, and 9.2%, respectively, on average across the 15-minute, 1-hour, and 4-hour forecasting tasks. In terms of forecasting accuracy and efficiency, AMPDNet significantly outperforms mainstream methods such as PatchTST and Transformer, validating the effectiveness of its architectural design.
+
+## 2. Environment setup
 
 ```
   conda create -n solar_predict python=3.9.23 
   conda activate solar_predict 
   pip install -r requirements.txt
 ```
-
-
 
 ## 3. Datasets
 
@@ -28,9 +26,9 @@ The Renewable-energy-generation-input-feature-variables-analysis dataset is as f
 
 https://github.com/Bob05757/Renewable-energy-generation-input-feature-variables-analysis
 
-## 4.Usage
+## 4. Usage
 
-* an example for train and evaluate a new model：
+* An example for train and evaluate a new model：
 
 ```
 bash ./scripts/run_PV1_old.sh
@@ -57,12 +55,20 @@ MSE_test: 33.64205933 RMSE_test: 5.80017753 MAE_test: 3.46225119 R2_test: 0.8424
 done!
 ```
 
-## 5.Acknowledgments
+## 5. Citation
 
-Work & Code is inspired by https://github.com/USTC-AI4EEE/AMPDNet.
+If you find our work useful in your research, please consider citing:
 
-
-
-## 6. Citation
+```latex
+@article{liu2026adaptive,
+  title={Adaptive multi-scale perception-based decoupled network for efficient and accurate photovoltaic forecasting},
+  author={Liu, Lei and Hu, Lelin and Guo, Zhongwei and Li, Bin and Zhao, Hongwei},
+  journal={Solar Energy},
+  volume={312},
+  pages={114563},
+  year={2026},
+  publisher={Elsevier}
+}
+```
 
 If you have any problems, contact me via liulei13@ustc.edu.cn.
