@@ -1,6 +1,6 @@
 # Adaptive Multi-scale Perception-based Decoupled Network for Efficient and Accurate Photovoltaic Forecasting
 
->**Authors:** Lei Liu , Lelin Hu , Zhongwei Guo , Bin Li , and Hongwei Zhao
+>**Authors:** Lei Liu, Lelin Hu, Zhongwei Guo, Bin Li, Hongwei Zhao
 
 This repo contains the code and data from our paper published in Journal of Solar Energy.
 
@@ -12,7 +12,7 @@ Photovoltaic (PV) power is significantly affected by meteorological factors such
 
 ## 2. Environment setup
 
-```
+```bash
   conda create -n solar_predict python=3.9.23 
   conda activate solar_predict 
   pip install -r requirements.txt
@@ -30,13 +30,13 @@ https://github.com/Bob05757/Renewable-energy-generation-input-feature-variables-
 
 * An example for train and evaluate a new model：
 
-```
+```bash
 bash ./scripts/run_PV1_old.sh
 ```
 
 - You can get the following output:
 
-```
+```bash
 bash ./scripts/run_PV1_old.sh🚀 model: ConvPVNet | task: 4h_64 | input_length: 64 | output_length:16
 /home/ghy/ghy/anaconda3/envs/solar/lib/python3.9/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
 Solar_processed_shape:(38012, 8)
